@@ -1,6 +1,6 @@
-# trabalho-web-II
+# calibra-manutencao
 
-Trabalho de Desenvolvimento Web II: sistema de **Controle de Manutenção de Equipamentos**.
+Trabalho de Desenvolvimento Web II: CALIBRA - Sistema de **Controle de Manutenção de Equipamentos**.
 
 O fluxo é baseado em solicitações de serviço. Cada mudança de estado (ABERTA, ORÇADA, APROVADA, REJEITADA, REDIRECIONADA, ARRUMADA, PAGA, FINALIZADA) fica no histórico da solicitação, com data e hora.
 
